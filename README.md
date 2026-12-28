@@ -13,3 +13,5 @@ My additions are under "My work" headings.
 5_02 Modelling Hackathon: Comparing modelsthat predict whether students pass
 
 6_03 ML in Practice: Choosing thresholds based on the cost of making mistakes 
+
+2_04 Transforms and concatenation: Comparing three ways of handling missing sales data 
