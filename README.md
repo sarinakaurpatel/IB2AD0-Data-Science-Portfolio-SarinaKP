@@ -9,5 +9,7 @@ My additions are under "My work" headings.
 
 ## Notebooks
 5_01 Random Forest and GBDT: Examining the relationship between tree depth and overfitting in credit risk
+
 5_02 Modelling Hackathon: Comparing modelsthat predict whether students pass
+
 6_03 ML in Practice: Choosing thresholds based on the cost of making mistakes 
